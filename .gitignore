@@ -1,5 +1,4 @@
 # environment variables
-.env
 # certification file
 csr.conf
 ca.*
@@ -25,3 +24,5 @@ stress_test.*
 
 # script files
 selfsignedcertificate.sh
+config.bat
+node_modules
